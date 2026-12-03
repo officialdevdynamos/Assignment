@@ -1,0 +1,6 @@
+{
+  "name": "RupeeSense",
+  "description": "Mobile-first AI personal finance assistant for first-job salaried graduates in India — UPI CSV parsing, two-layer categorisation, explainable insights, 50/30/20 budgeting, and India-focused financial literacy chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
